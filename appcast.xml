@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.24</title>
+            <pubDate>Mon, 07 Dec 2026 17:47:16 -0500</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.24</h2>
+<p>A place to see all your spaces, a calmer way to make one, and an agent’s light that feels alive.</p>
+<ul>
+  <li><b>The overview.</b> ⇧⌘O, or the new grid button at the foot of the sidebar, lays out every space as a card in its own colours with its tabs, and every download as a card with a picture of the file. Click a space to go there; hover to edit or delete it.</li>
+  <li><b>New Space, set up first.</b> The + now opens a short wizard: a name and icon (or one of the suggestions), a look, and whether the space keeps its own cookies, with a live picture of its sidebar beside you. Nothing is made until you choose Create.</li>
+  <li><b>Delete asks first.</b> Deleting a space now asks, in a card that says plainly what goes with it.</li>
+  <li><b>Centred spaces.</b> The space icons sit centred at the foot of the sidebar, and the stray dot that sometimes appeared by the + is gone.</li>
+  <li><b>An agent’s light, reimagined.</b> While an agent works, soft swells of its colour rise off the edge of the page here and there, drifting and fading, never in the same place twice.</li>
+  <li><b>Show All downloads.</b> The downloads popover has a Show All button that opens them in the overview.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.24/Koan-0.1.24.zip" length="21420437" type="application/octet-stream" sparkle:edSignature="6cWcVy97zegY7z5HjftHWs076FruYq9DQox0IrUNCS5zFjx7t/agmvWg1TNwFUhfdZROJhGVKpMkXJeoKlP0BA=="/>
+        </item>
+        <item>
             <title>0.1.23</title>
             <pubDate>Mon, 07 Dec 2026 16:13:27 -0500</pubDate>
             <sparkle:version>26</sparkle:version>
@@ -144,25 +163,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.15/Koan-0.1.15.zip" length="20535399" type="application/octet-stream" sparkle:edSignature="v0jV4MXe2vT37SJ3Sl89A++1OdNpY6MtSIextaFwp6W/Irs/Nit98iYyjsUPyJzPeqZns07ph3y5f3PDvl9RDg=="/>
         </item>
-        <item>
-            <title>0.1.14</title>
-            <pubDate>Fri, 13 Nov 2026 15:55:30 -0500</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.14</h2>
-<ul>
-  <li><b>What’s New, redesigned.</b> This page now opens once after each update, with every release dated and the ones you haven’t seen marked as new. Settings ▸ Updates has a switch for it, and Help ▸ What’s New in Koan opens it any time.</li>
-  <li><b>A Glance opened as a tab takes clicks again.</b> After Open as Tab or Open in Split View, the page could stop responding to clicks and typing until Koan was quit. Koan also now checks, whenever a tab settles, that its page can take a click, and repairs it if not.</li>
-  <li><b>Websites see the light or dark you asked for.</b> Sites that follow your Mac’s appearance could get stuck in light mode in Dark Mode, because Koan had judged them light-only. A page is now told only what you chose: the site’s setting, the workspace’s, or the default in Settings.</li>
-  <li><b>⌘S shows and hides the sidebar</b> (compact mode), as in Arc and Zen. Save Page As… moves to ⌃⌘S. Shortcuts you’ve customised are kept.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.14/Koan-0.1.14.zip" length="20449351" type="application/octet-stream" sparkle:edSignature="Lv+AtZ+MAdiqaYS/PS0EVhjyee64KmMffvGQJFFHTD5c/sF2pXM38HTxVF566Lyt/w/kIwrMpFvCY2nlmbLECQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: irkHQIxhm9qSG7jzT6EJbDHuQkup1HQlFVH62nO65xwsmyfgtsr4w59gCu4R96puv54RiXUKriFuQCUGyMYlAg==
-length: 15751
+edSignature: TIXG4COzYNTmQZODfgx20vsMirPYZq40FKFlB6pPyIWMf78kA3xW0b0DzgimizLiMLyJqwRjdhF4yg3LD1MmDA==
+length: 15966
 -->
