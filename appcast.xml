@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.23</title>
+            <pubDate>Mon, 07 Dec 2026 16:13:27 -0500</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.23</h2>
+<p>Koan steps out of the sandbox, the agent’s light takes its own colour, and AutoFill knows when to get out of the way.</p>
+<ul>
+  <li><b>No more sandbox.</b> Koan now runs the way Chrome and Firefox do, so it can open any file on your Mac you can, a typed path included. Your tabs, history, settings and site data come along on the first launch: Koan copies them across and leaves the old copy where it was. Like Chrome’s, Koan’s files can now be read by other apps you run; your saved passwords and cards stay in the Keychain, behind Touch ID.</li>
+  <li><b>Each agent in its own colour.</b> The light round a tab an agent is working in is now one calm colour: Claude’s coral, Codex’s green, Cursor’s orange, Gemini’s blue, and so on. It breathes slowly, with a sheen running round the edge, and its pointer carries the agent’s name.</li>
+  <li><b>Round the page, not the window.</b> When you’re looking at the tab the agent is in, the light frames the page itself, on its rounded corners, and follows it as the sidebar moves.</li>
+  <li><b>Suggestions that leave.</b> The password and AutoFill suggestions close when you click elsewhere, switch tabs or apps, or submit, and no longer come straight back after filling. They follow their field as the page scrolls, and land under it even when the form sits in another site’s frame. “Save password?” closes when you click away.</li>
+  <li><b>No phone number in your birthday.</b> A date of birth or an ID number box is no longer mistaken for a phone field.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.23/Koan-0.1.23.zip" length="21095886" type="application/octet-stream" sparkle:edSignature="0xQjuTL/SC2HefJvGjfC9wQBBmA0utPht34ZypHiZAfe6cNUlUj4FHZ6yTGVGi1NT3z0XU50QhOyQLEtg3T6Cg=="/>
+        </item>
+        <item>
             <title>0.1.22</title>
             <pubDate>Mon, 07 Dec 2026 12:45:30 -0500</pubDate>
             <sparkle:version>25</sparkle:version>
@@ -142,24 +160,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.14/Koan-0.1.14.zip" length="20449351" type="application/octet-stream" sparkle:edSignature="Lv+AtZ+MAdiqaYS/PS0EVhjyee64KmMffvGQJFFHTD5c/sF2pXM38HTxVF566Lyt/w/kIwrMpFvCY2nlmbLECQ=="/>
         </item>
-        <item>
-            <title>0.1.13</title>
-            <pubDate>Fri, 13 Nov 2026 13:23:56 -0500</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.13</h2>
-<ul>
-  <li><b>Pasting an image into a GitHub comment works.</b> Smart dashes and smart quotes are now off in web pages, as in Safari. Before, Koan turned the <code>--</code> in text a page inserted into a dash, so GitHub never found its "Uploading…" placeholder and the image never appeared. Any site that inserts text and looks for it again is fixed the same way.</li>
-  <li><b>Typing in Pages.</b> Settings ▸ Pages has a new group: check spelling while typing (now on, as in Safari), grammar, automatic correction, smart quotes, smart dashes, text replacement and smart links. A change applies to pages that are already open.</li>
-  <li><b>Koan can no longer lock up behind a menu nobody can see.</b> When another app pressed one of Koan's menus through accessibility while Koan was in the background, macOS left Koan waiting inside a menu that was never drawn, and no click or key reached it. Koan now ends such a menu within a few seconds. A menu you can see is never closed.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.13/Koan-0.1.13.zip" length="20358896" type="application/octet-stream" sparkle:edSignature="925L8JWCsw8l+X09GkVfEE6fY8OqM59GR0P9bkoy7dyONLWq11n2ZiocdLsmXUnOWUdr0y+gSPMbaYy4KgPUAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: AAxA/1DkDcFJL86OMZL21Nr7oOoE0f2RHcHo5U/D9oIMB0fOxggSTutQgkO5V/zSYhndBnXEDOmwhlVZyo2KAA==
-length: 15203
+edSignature: irkHQIxhm9qSG7jzT6EJbDHuQkup1HQlFVH62nO65xwsmyfgtsr4w59gCu4R96puv54RiXUKriFuQCUGyMYlAg==
+length: 15751
 -->
