@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.22</title>
+            <pubDate>Mon, 07 Dec 2026 12:45:30 -0500</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.22</h2>
+<p>See what an agent is doing while it uses Koan.</p>
+<ul>
+  <li><b>A light round its tab.</b> While an agent works in a tab, light runs round that tab’s row in the sidebar, so you can tell at a glance which tab is in its hands.</li>
+  <li><b>A frame round the window.</b> If you’re looking at the tab the agent is working in, or it’s clicking and typing in your window, the whole window is framed by the same slowly turning light.</li>
+  <li><b>Its own pointer.</b> Where an agent clicks, hovers, drags or scrolls, a pointer of its own glides to the spot, with a badge saying what it’s doing: <i>Clicking “New Tab”</i>, <i>Pressing ⌘T</i>, <i>Opening github.com</i>. Your own pointer never moves.</li>
+  <li><b>Yours to switch off.</b> It all fades a few seconds after the agent stops, or as soon as you click or type in that window. It never appears in the agent’s screenshots. Settings ▸ Agent Control ▸ Show what agents are doing turns it off; agents can’t.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.22/Koan-0.1.22.zip" length="21016945" type="application/octet-stream" sparkle:edSignature="PjwZbmP1EL/8m3lsEqwLRR70pK6OVt2FX1/S9Lxmyq4+uKYbNKy12sZw+vJ7v3ASxjtwULwePnT6PS04ttisAg=="/>
+        </item>
+        <item>
             <title>0.1.21</title>
             <pubDate>Fri, 20 Nov 2026 16:20:51 -0500</pubDate>
             <sparkle:version>24</sparkle:version>
@@ -140,26 +157,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.13/Koan-0.1.13.zip" length="20358896" type="application/octet-stream" sparkle:edSignature="925L8JWCsw8l+X09GkVfEE6fY8OqM59GR0P9bkoy7dyONLWq11n2ZiocdLsmXUnOWUdr0y+gSPMbaYy4KgPUAA=="/>
         </item>
-        <item>
-            <title>0.1.12</title>
-            <pubDate>Thu, 12 Nov 2026 23:48:07 -0500</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.12</h2>
-<ul>
-  <li><b>Local files open.</b> An HTML file opened from Finder, from another app, with <code>open</code> or with File ▸ Open File… now renders. Before, it loaded for ever on a blank page. Koan remembers the file, so reloading, relaunching and a pinned tab for it keep working.</li>
-  <li><b>A file Koan isn't allowed to read says so.</b> macOS only lets Koan open files you choose, so a typed or pasted file address that it can't read now shows a page that explains this, with a Choose File… button, instead of a spinner. A folder's address shows its contents.</li>
-  <li><b>Pages with files beside them.</b> When a local page's styles, scripts or images are in a folder Koan hasn't been given, a small bar on the page offers Allow Folder…, once per folder.</li>
-  <li>A website still can't link to, open or embed a file on your Mac.</li>
-  <li>Quitting works even when Koan is stuck: it now ends by itself after ten seconds if it can't finish quitting normally.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.12/Koan-0.1.12.zip" length="20298394" type="application/octet-stream" sparkle:edSignature="5MUV8qdd866xOJbqBMCixmiJjdpcUag2iSWQIqwZ7d+s3TW/uGViPyk+azuIV0c6Px3N/2GHkFOzqKjV4keZDA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: dsL4ayIk9iTOEFD2WK+vjlOUcR32Mz3quVCJHB+mhbOuNCAomKwt1IGD6hjp2d62aOpL2ZPPvXZr0u2ZyEb/BQ==
-length: 15195
+edSignature: AAxA/1DkDcFJL86OMZL21Nr7oOoE0f2RHcHo5U/D9oIMB0fOxggSTutQgkO5V/zSYhndBnXEDOmwhlVZyo2KAA==
+length: 15203
 -->
