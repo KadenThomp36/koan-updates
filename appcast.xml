@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.26</title>
+            <pubDate>Tue, 08 Dec 2026 08:48:16 -0500</pubDate>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.26</h2>
+<p>Know at a glance when you’re not on production.</p>
+<ul>
+  <li><b>Hazard tape for test sites.</b> Development, test and staging sites get yellow-and-black tape round the page and its tab in the sidebar. The page sits inside the tape, so nothing on it is covered, and each pane of a split gets its own.</li>
+  <li><b>Found from the address.</b> Koan recognises <code>localhost</code> and other addresses on your Mac, <code>.test</code> names, tunnels such as ngrok and Codespaces, preview deployments on Vercel, Netlify, Cloudflare Pages and Firebase, a development server on your local network, and words like staging, dev, qa, uat and pre-prod in the address. Real sites that only look like test sites, such as <code>dev.to</code>, are left alone.</li>
+  <li><b>Tools on the tape.</b> The label hanging from the top of the tape says what kind of site it is. Click it to hard reload, clear the site’s cookies and storage (that site only, never production’s), open the Web Inspector, or open the same page on production.</li>
+  <li><b>Your call, per site.</b> Remove the tape from a site Koan got wrong, or mark one it missed, from the label, the site menu by the address, or View ▸ Mark Site as Test Environment. Settings ▸ Pages ▸ Test Environments lists your choices, takes your own words, and turns it all off.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.26/Koan-0.1.26.zip" length="21644896" type="application/octet-stream" sparkle:edSignature="XjX4BIQMYq5kBCrKIEuDO2tGRhUz+EkU470rSVEmF+jahWJbX+PzumIB26X9wgap+/f/N9afx1bZv4AhCQyJCw=="/>
+        </item>
+        <item>
             <title>0.1.25</title>
             <pubDate>Mon, 07 Dec 2026 22:02:01 -0500</pubDate>
             <sparkle:version>28</sparkle:version>
@@ -150,23 +167,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.17/Koan-0.1.17.zip" length="20689862" type="application/octet-stream" sparkle:edSignature="xNmR4zB0aBt+Rn8gI4BwkvShkGk7KCNnpABgN4pSbPXSr3rNq0iYP4zxdNburqSy94TgfibsMRF2WQ3BfXlcBA=="/>
         </item>
-        <item>
-            <title>0.1.16</title>
-            <pubDate>Tue, 17 Nov 2026 09:48:46 -0500</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.16</h2>
-<ul>
-  <li><b>A quick, clean Clear.</b> Tabs below your pins fade and slide away in a short motion. The page you’re viewing stays open, along with visible split panes and pages in your other windows.</li>
-  <li><b>Previews stay beside their tabs.</b> Hover cards wait for the hovered row’s position and follow it when it changes, fixing previews that occasionally appeared near the top or bottom of the window.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.16/Koan-0.1.16.zip" length="20537693" type="application/octet-stream" sparkle:edSignature="pT7WlNmQqkaadK30iaycneVBzWC2akwwMB5cGsykSUorvBJebK5ms85SKFvu2AC+ViFR6Ey2iAgavGiojFFxDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: MEf/f/Bw6Z04sp35aCf/Ef5U+8cVygEz1ITtXJg6BJV6UVsnf5DNZKeRiHBkEyk8J2kYvBfqvAcD9Kf7XTAHAA==
-length: 15914
+edSignature: S08tKYMzbgFdQiSsoIAH/oBuNu3lhJv+A7ot6CcY8DKFaN6UiuST7Ix/x7C7gkKHn0uYlfOCoC7ryN/4ON/+Cg==
+length: 16828
 -->
