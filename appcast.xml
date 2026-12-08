@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.28</title>
+            <pubDate>Tue, 08 Dec 2026 10:47:29 -0500</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>0.1.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.28</h2>
+<p>An agent’s light, softer and wider.</p>
+<ul>
+  <li><b>Softer, wider swells.</b> The light round the page rises out of the edge and settles back into it, with long, gradual falloffs and no visible rim, and each swell spreads wider along the edge.</li>
+  <li><b>Inside the tab.</b> A tab an agent is working in now glows from inside its row, behind its title, with only a faint glow around it.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.28/Koan-0.1.28.zip" length="21660016" type="application/octet-stream" sparkle:edSignature="LM71VGGkNnYhMzJ4lwB6wpKAjO5lJN3Q93B0kV6nDmR3iGRNEz7L9ZHwFVBTghOPR8RAFbwOnnNC2RL3oswlDw=="/>
+        </item>
+        <item>
             <title>0.1.26</title>
             <pubDate>Tue, 08 Dec 2026 08:48:16 -0500</pubDate>
             <sparkle:version>29</sparkle:version>
@@ -150,26 +165,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.18/Koan-0.1.18.zip" length="20695684" type="application/octet-stream" sparkle:edSignature="/ELArWAeY0qQ1plaqvzKfC3QkXxOPfS2Ik4kMH+j5zbP7knEXPBqWY9AjKBTVlM59GDRkt1xruC09DxtgCaTAg=="/>
         </item>
-        <item>
-            <title>0.1.17</title>
-            <pubDate>Thu, 19 Nov 2026 09:11:17 -0500</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.17</h2>
-<ul>
-  <li><b>Drags you can see.</b> When you drag a tab, it lifts out of the sidebar and the rows slide apart to open its place where it would land, whether that’s among your tabs, in your pins, inside a folder or in the essentials. Letting go drops it exactly there, with nothing jumping.</li>
-  <li><b>Feel each step.</b> On a Force Touch trackpad, a light tick marks every new place as you drag, and a firmer one marks a folder or workspace springing open and the drop itself.</li>
-  <li><b>Folders and essentials move too.</b> A dragged folder takes everything in it along as one piece. Essentials tiles slide from cell to cell, and a tab dragged up into them gets an empty tile waiting for it.</li>
-  <li><b>No more drops that bounce back.</b> Letting go just beside a folder’s tabs, or in the sidebar’s edges, now lands where you meant instead of sending the tab back where it came from.</li>
-  <li><b>A now-playing card in Koan’s own hand.</b> What’s playing in a background tab now sits inside Koan’s ensō: the brush writes the circle as the track plays, its leading edge breaking into bristles, and the artwork fades into grain beneath it. Minimized and in the collapsed sidebar it’s the same disc.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.17/Koan-0.1.17.zip" length="20689862" type="application/octet-stream" sparkle:edSignature="xNmR4zB0aBt+Rn8gI4BwkvShkGk7KCNnpABgN4pSbPXSr3rNq0iYP4zxdNburqSy94TgfibsMRF2WQ3BfXlcBA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: S08tKYMzbgFdQiSsoIAH/oBuNu3lhJv+A7ot6CcY8DKFaN6UiuST7Ix/x7C7gkKHn0uYlfOCoC7ryN/4ON/+Cg==
-length: 16828
+edSignature: kkjhkqxrIDrNyynQD37zvtAWG2f8SfJIXzzj+c9ZgDcZB8GAFBSobqyeAm1pBex4lvp4KsvdlzNvsopyrV4ACQ==
+length: 16001
 -->
