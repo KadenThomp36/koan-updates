@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.25</title>
+            <pubDate>Mon, 07 Dec 2026 22:02:01 -0500</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.25</h2>
+<p>An agent’s light, smoother and easier to see.</p>
+<ul>
+  <li><b>Smooth round the corners.</b> The swells of light round the page and round a tab’s row now bend round corners as smoothly as they run along the sides, with no more odd shapes swinging across the edge.</li>
+  <li><b>Easier to see.</b> The light is deeper in colour and reaches further in from the page’s edge, and a tab an agent is working in glows more clearly in the sidebar.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.25/Koan-0.1.25.zip" length="21425387" type="application/octet-stream" sparkle:edSignature="dvfalWrLFTOs9bmN7NwGeVQTLmNYtTFP2hjdOLmT61IfD+hZsBKZnf5diqMeEhf3LdOJTOBEYBnQUbh06npIAQ=="/>
+        </item>
+        <item>
             <title>0.1.24</title>
             <pubDate>Mon, 07 Dec 2026 17:47:16 -0500</pubDate>
             <sparkle:version>27</sparkle:version>
@@ -149,23 +164,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.16/Koan-0.1.16.zip" length="20537693" type="application/octet-stream" sparkle:edSignature="pT7WlNmQqkaadK30iaycneVBzWC2akwwMB5cGsykSUorvBJebK5ms85SKFvu2AC+ViFR6Ey2iAgavGiojFFxDg=="/>
         </item>
-        <item>
-            <title>0.1.15</title>
-            <pubDate>Fri, 13 Nov 2026 20:07:51 -0500</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.15</h2>
-<ul>
-  <li><b>Icons for sites you haven’t opened on this Mac.</b> A tab, pinned tab, essential or bookmark that arrived by sync, or from another device’s list, used to show a blank icon until you opened it here. Koan now asks the site itself for its icon while the row is on screen: a request with no cookies, never to an icon service, never for private windows, and once per site. Settings ▸ Privacy has a switch for it.</li>
-  <li>Clear History also forgets which sites were asked for an icon.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.15/Koan-0.1.15.zip" length="20535399" type="application/octet-stream" sparkle:edSignature="v0jV4MXe2vT37SJ3Sl89A++1OdNpY6MtSIextaFwp6W/Irs/Nit98iYyjsUPyJzPeqZns07ph3y5f3PDvl9RDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: TIXG4COzYNTmQZODfgx20vsMirPYZq40FKFlB6pPyIWMf78kA3xW0b0DzgimizLiMLyJqwRjdhF4yg3LD1MmDA==
-length: 15966
+edSignature: MEf/f/Bw6Z04sp35aCf/Ef5U+8cVygEz1ITtXJg6BJV6UVsnf5DNZKeRiHBkEyk8J2kYvBfqvAcD9Kf7XTAHAA==
+length: 15914
 -->
