@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.30</title>
+            <pubDate>Tue, 08 Dec 2026 12:35:09 -0500</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.1.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.30</h2>
+<p>A faster, steadier Find in Page that reaches everywhere on the page.</p>
+<ul>
+  <li><b>Nested content.</b> ⌘F now searches open shadow roots and slots, steps across iframes, opens closed <code>&lt;details&gt;</code> and hidden-until-found sections when you step to them, and scrolls inner scrolling boxes to the match.</li>
+  <li><b>No more stuck highlights.</b> Highlights are updated in place so cleared matches don’t linger after typing, backspacing, or pressing Esc, and leaving a page clears them before it enters the back-forward cache.</li>
+  <li><b>Faster on long pages.</b> The page’s text is read once and reused as you type, cutting per-keystroke search time on very large pages by 4–5×, and opening ⌘F starts preparing the page while you begin typing.</li>
+  <li><b>Split view, PDFs, and live counts.</b> The find bar now appears in split panes and over PDFs, counts update automatically when the page changes underneath, accents and curly quotes match naturally, and a new search starts from the current selection.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.30/Koan-0.1.30.zip" length="21860426" type="application/octet-stream" sparkle:edSignature="BMhFGLOPlpiGwKwoDj3/SoRgol+4Tz2iDVRUFkDb3VgUkDFvGBI467YszuWsPbYJemd509FdZe+NEUDr9As0Dw=="/>
+        </item>
+        <item>
             <title>0.1.29</title>
             <pubDate>Tue, 08 Dec 2026 11:36:25 -0500</pubDate>
             <sparkle:version>32</sparkle:version>
@@ -153,24 +170,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.20/Koan-0.1.20.zip" length="20804838" type="application/octet-stream" sparkle:edSignature="+hFq4JzhdKU69krC7dUi4ddSN4b40wq7CoaFJT0m1J974aB09xUjsEFgmOy00zlpgUCOtYtF/qtd4uKExHXeBw=="/>
         </item>
-        <item>
-            <title>0.1.19</title>
-            <pubDate>Thu, 19 Nov 2026 10:39:04 -0500</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.19</h2>
-<ul>
-  <li><b>You drag the tab itself.</b> Picking up a tab lifts the row you grabbed, at its own size, and it follows your pointer. Let go in the sidebar and that same row settles straight into its place, a pin, a folder or an essential’s tile, with nothing waiting in between. Let go where it can’t go and it slides back home.</li>
-  <li><b>Ink that’s still wet.</b> While something plays, the now-playing card’s ensō carries the dry-brush streaks of a real stroke, and they drift slowly along it as the brush lays down ink; pause, and they dry where they are. Live streams that never advance now look alive too. The artwork tucks under the stroke all the way round and softens into grain only toward the gap.</li>
-  <li><b>Volume in the card.</b> The card’s speaker shows how loud the tab is. Click it for a volume slider with a mute button beside it; it tucks away again when you move off the card. The level holds as the tab moves between pages.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.19/Koan-0.1.19.zip" length="20793291" type="application/octet-stream" sparkle:edSignature="Br6JEIJdMAROE3A76tYkZhwI+2UrdrLGm1RVPUTcMltJ9Q02VurcRqr1KwJuFuN5pAaEcI8OPP5ZJjMNYplvBQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: A8jN2m1tALwr3dXI2/xIC/v7zJW9Pnh8VSyrfBkt51qpusTfAOIeFRVeB9cRs9Al6iFmYokfPa2gTMRjpg05Aw==
-length: 16610
+edSignature: Q6qZDC3jOmnBtq/DpTCT1d8nuiKwfpbUltalbJtCFh03JV5378DkiqC3RDjix2AIS4A+QyXldbgE0ba78JvHCg==
+length: 16690
 -->
