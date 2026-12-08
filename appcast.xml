@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.32</title>
+            <pubDate>Tue, 08 Dec 2026 13:24:43 -0500</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.32</h2>
+<p>A Zen-style slide-over Library, and HTTPS sites that can talk to local servers with your say-so.</p>
+<ul>
+  <li><b>Slide-over Library.</b> Downloads, Spaces, History, Bookmarks, and Other Devices now live together in a full-height drawer that slides cleanly from the sidebar’s edge. ⇧⌘O reopens where you left off, and ⌥⌘L opens straight to Downloads.</li>
+  <li><b>One footer button.</b> The separate Downloads button and full-window Spaces overview are folded into the Library button in the sidebar footer, which still shows the progress ring and completion flourish while downloads run.</li>
+  <li><b>HTTPS to local servers.</b> Secure pages can now reach local servers on <code>localhost</code>, <code>*.localhost</code>, <code>127.0.0.1</code>, and <code>::1</code> over <code>fetch</code> and <code>XMLHttpRequest</code> once you grant the site’s “Apps on This Mac” permission (Ask by default, with real <code>Origin</code> headers and CORS preflight).</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.32/Koan-0.1.32.zip" length="21909659" type="application/octet-stream" sparkle:edSignature="+ox/XGW0IF2nxk9rWh1GCIfBBEiHHgJ6QnssFj9Xx8II2Fir+M5kDZxGTxJQ1hEWHVylBk73eSdnCWbr3YeTBQ=="/>
+        </item>
+        <item>
             <title>0.1.31</title>
             <pubDate>Tue, 08 Dec 2026 12:55:44 -0500</pubDate>
             <sparkle:version>34</sparkle:version>
@@ -153,26 +169,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.22/Koan-0.1.22.zip" length="21016945" type="application/octet-stream" sparkle:edSignature="PjwZbmP1EL/8m3lsEqwLRR70pK6OVt2FX1/S9Lxmyq4+uKYbNKy12sZw+vJ7v3ASxjtwULwePnT6PS04ttisAg=="/>
         </item>
-        <item>
-            <title>0.1.21</title>
-            <pubDate>Fri, 20 Nov 2026 16:20:51 -0500</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.21</h2>
-<p>For agents that use Koan on your behalf.</p>
-<ul>
-  <li><b>Agents can attach files.</b> An agent can now give a page a file however the page asks for one: a file field, an Upload button or menu, or a drop zone. The page gets the file as if you’d chosen it, and no open panel appears on your screen. When you click Upload yourself, you still get the usual panel.</li>
-  <li><b>Clicks that count.</b> When an agent clicks something on a page you can see, it’s now a real click, so sites that ignore clicks made by scripts respond to it.</li>
-  <li><b>Covered windows stay current.</b> While an agent works in a window that’s behind others, its page keeps drawing, so menus it opens are where they should be and show up in its screenshots.</li>
-  <li><b>Nothing waits for ever.</b> If something an agent asked for can’t finish, Koan now says so within a couple of minutes instead of leaving it waiting.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.21/Koan-0.1.21.zip" length="20912400" type="application/octet-stream" sparkle:edSignature="tQRYs4464+8UxSFjaZotzRLrSKxVfDYBtrYOL9htFJdNv0LmKKMwsZZb54GrY9yCvep6xDm6Pkv82agr8t+ZAA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 22buvHn5VukW6gDcNsFSmJiuIBqdg+CG8cCXGznjDL2HzK8q1dYynbykslYHYYFzCmNLh8AYCJ2hIKikEmH+AA==
-length: 16522
+edSignature: Kwvr+WWTi+lOha2MpLtUc+AAVdN+H36BGH1EljaZQqZcu7sRoDJX6H6l0HsiKnw3m6Kq8YZ1HnhBa4a+rxf8AA==
+length: 16589
 -->
