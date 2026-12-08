@@ -6,22 +6,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
-            <title>0.1.27</title>
-            <pubDate>Tue, 08 Dec 2026 09:51:11 -0500</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>0.1.27</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.27</h2>
-<p>Test environments, recognised more cleverly.</p>
-<ul>
-  <li><b>More environments.</b> Addresses with passive, standby, PPE, hotfix, POC and a few more in them now get the tape, alongside staging, dev, QA and UAT.</li>
-  <li><b>Beta, when it means an environment.</b> Words that are also product names, like beta, demo and preview, now count when they name an environment, as in <code>launchpad.beta.example.com</code>, <code>beta2.example.com</code> or <code>api-beta.example.com</code>. A public beta such as <code>beta.example.com</code> on its own, or an address that says prod or live, is left alone.</li>
-  <li><b>Fewer wrong guesses.</b> An image server at <code>preview.</code>, a local listings site at <code>local.</code> or an app named after a framework on a hosting platform no longer gets taped by mistake.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.27/Koan-0.1.27.zip" length="21656946" type="application/octet-stream" sparkle:edSignature="aq36X9S8ccgBMk+ogpXeXvxiziBtr/qcMSG/qX8aEXbAhf3gFGzLcytRhCnYCcek9Eb8a8qPCCB0MBqKiuVHDw=="/>
-        </item>
-        <item>
             <title>0.1.26</title>
             <pubDate>Tue, 08 Dec 2026 08:48:16 -0500</pubDate>
             <sparkle:version>29</sparkle:version>
@@ -166,9 +150,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.18/Koan-0.1.18.zip" length="20695684" type="application/octet-stream" sparkle:edSignature="/ELArWAeY0qQ1plaqvzKfC3QkXxOPfS2Ik4kMH+j5zbP7knEXPBqWY9AjKBTVlM59GDRkt1xruC09DxtgCaTAg=="/>
         </item>
+        <item>
+            <title>0.1.17</title>
+            <pubDate>Thu, 19 Nov 2026 09:11:17 -0500</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.17</h2>
+<ul>
+  <li><b>Drags you can see.</b> When you drag a tab, it lifts out of the sidebar and the rows slide apart to open its place where it would land, whether that’s among your tabs, in your pins, inside a folder or in the essentials. Letting go drops it exactly there, with nothing jumping.</li>
+  <li><b>Feel each step.</b> On a Force Touch trackpad, a light tick marks every new place as you drag, and a firmer one marks a folder or workspace springing open and the drop itself.</li>
+  <li><b>Folders and essentials move too.</b> A dragged folder takes everything in it along as one piece. Essentials tiles slide from cell to cell, and a tab dragged up into them gets an empty tile waiting for it.</li>
+  <li><b>No more drops that bounce back.</b> Letting go just beside a folder’s tabs, or in the sidebar’s edges, now lands where you meant instead of sending the tab back where it came from.</li>
+  <li><b>A now-playing card in Koan’s own hand.</b> What’s playing in a background tab now sits inside Koan’s ensō: the brush writes the circle as the track plays, its leading edge breaking into bristles, and the artwork fades into grain beneath it. Minimized and in the collapsed sidebar it’s the same disc.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.17/Koan-0.1.17.zip" length="20689862" type="application/octet-stream" sparkle:edSignature="xNmR4zB0aBt+Rn8gI4BwkvShkGk7KCNnpABgN4pSbPXSr3rNq0iYP4zxdNburqSy94TgfibsMRF2WQ3BfXlcBA=="/>
+        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +DUEk2hCBXWkD0v3qs5SKPbOz4uVdq1h7m28VsRBcO80cp0QbMEMKCdCoQNW4zn0ZUkihd3VimNI7F/Sup0oDw==
-length: 16427
+edSignature: S08tKYMzbgFdQiSsoIAH/oBuNu3lhJv+A7ot6CcY8DKFaN6UiuST7Ix/x7C7gkKHn0uYlfOCoC7ryN/4ON/+Cg==
+length: 16828
 -->
