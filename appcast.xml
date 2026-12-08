@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.29</title>
+            <pubDate>Tue, 08 Dec 2026 11:36:25 -0500</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.29</h2>
+<p>Quieter tape, and a developer’s tools in the corner.</p>
+<ul>
+  <li><b>Calmer tape.</b> The tape round test environments is a muted ochre and charcoal now: still unmistakable, no longer shouting over the page.</li>
+  <li><b>Tools in the corner.</b> The label sits in the page’s top-right corner, with a toggle that opens a card of tools: open the same page on production or in another browser, hard reload, take a screenshot of the page or the whole of it, the Web Inspector, the page’s source, reload without content blockers, switch the site between light and dark, and see how much the site stores with a button to clear it.</li>
+  <li><b>Your card, your way.</b> Right-click the card to choose what it shows, or do it in Settings ▸ Pages ▸ Test Environments. Esc or a click anywhere else closes it.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.29/Koan-0.1.29.zip" length="21817095" type="application/octet-stream" sparkle:edSignature="DA/mddpkIItOC8odF7kopbuTfHB62V5hBKnZWo5XDE7INi9546EOvTjMwAdeORYp+83C4Q1OHTbNuxTlDDwuDA=="/>
+        </item>
+        <item>
             <title>0.1.28</title>
             <pubDate>Tue, 08 Dec 2026 10:47:29 -0500</pubDate>
             <sparkle:version>31</sparkle:version>
@@ -152,22 +168,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.19/Koan-0.1.19.zip" length="20793291" type="application/octet-stream" sparkle:edSignature="Br6JEIJdMAROE3A76tYkZhwI+2UrdrLGm1RVPUTcMltJ9Q02VurcRqr1KwJuFuN5pAaEcI8OPP5ZJjMNYplvBQ=="/>
         </item>
-        <item>
-            <title>0.1.18</title>
-            <pubDate>Thu, 19 Nov 2026 09:54:06 -0500</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.18</h2>
-<ul>
-  <li><b>Nothing left behind after a drag.</b> An empty place could stay in the sidebar or the essentials after you dropped a tab, as if the drag were still going on. It now goes as soon as you let go.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.18/Koan-0.1.18.zip" length="20695684" type="application/octet-stream" sparkle:edSignature="/ELArWAeY0qQ1plaqvzKfC3QkXxOPfS2Ik4kMH+j5zbP7knEXPBqWY9AjKBTVlM59GDRkt1xruC09DxtgCaTAg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: kkjhkqxrIDrNyynQD37zvtAWG2f8SfJIXzzj+c9ZgDcZB8GAFBSobqyeAm1pBex4lvp4KsvdlzNvsopyrV4ACQ==
-length: 16001
+edSignature: A8jN2m1tALwr3dXI2/xIC/v7zJW9Pnh8VSyrfBkt51qpusTfAOIeFRVeB9cRs9Al6iFmYokfPa2gTMRjpg05Aw==
+length: 16610
 -->
