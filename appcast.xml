@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.31</title>
+            <pubDate>Tue, 08 Dec 2026 12:55:44 -0500</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.31</h2>
+<p>⌘F now searches inside text fields and text areas.</p>
+<ul>
+  <li><b>Text inputs and text areas.</b> Find in Page now matches and highlights values inside visible text <code>&lt;input&gt;</code> and <code>&lt;textarea&gt;</code> fields (while skipping password fields), scrolls inner scroll containers and wide inputs to the match, updates live as fields are edited, supports ⌘E from input selections, and selects the matched text inside the field when you press Esc.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.31/Koan-0.1.31.zip" length="21868027" type="application/octet-stream" sparkle:edSignature="OJbnXDtAsWk3hJxfMKg0cQ1FMrgHo+WDANk0Yy85OOm2QDTU5Ft/UVZ9iu4f1OsoDFUb0eWw6NoH/DHmAabgDg=="/>
+        </item>
+        <item>
             <title>0.1.30</title>
             <pubDate>Tue, 08 Dec 2026 12:35:09 -0500</pubDate>
             <sparkle:version>33</sparkle:version>
@@ -156,23 +170,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.21/Koan-0.1.21.zip" length="20912400" type="application/octet-stream" sparkle:edSignature="tQRYs4464+8UxSFjaZotzRLrSKxVfDYBtrYOL9htFJdNv0LmKKMwsZZb54GrY9yCvep6xDm6Pkv82agr8t+ZAA=="/>
         </item>
-        <item>
-            <title>0.1.20</title>
-            <pubDate>Thu, 19 Nov 2026 12:01:26 -0500</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.20</h2>
-<ul>
-  <li><b>Feel a drag in your mouse.</b> If you have a Logitech MX Master 4, it can now tap as you drag tabs, the way a trackpad does: lightly each time the place you’d drop moves, a little firmer when a folder or workspace opens under you and when you let go. Turn on Settings ▸ Tabs ▸ Haptics on an MX Master 4. It needs Logi Options+ and its free HapticWeb plugin, and Koan only ever talks to it on your own Mac.</li>
-  <li><b>Ink that holds its shape.</b> The now-playing card’s flowing ink no longer turns into bars after you minimize the card and bring it back, and its dry-brush texture reads cleanly on the minimized pill.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.20/Koan-0.1.20.zip" length="20804838" type="application/octet-stream" sparkle:edSignature="+hFq4JzhdKU69krC7dUi4ddSN4b40wq7CoaFJT0m1J974aB09xUjsEFgmOy00zlpgUCOtYtF/qtd4uKExHXeBw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Q6qZDC3jOmnBtq/DpTCT1d8nuiKwfpbUltalbJtCFh03JV5378DkiqC3RDjix2AIS4A+QyXldbgE0ba78JvHCg==
-length: 16690
+edSignature: 22buvHn5VukW6gDcNsFSmJiuIBqdg+CG8cCXGznjDL2HzK8q1dYynbykslYHYYFzCmNLh8AYCJ2hIKikEmH+AA==
+length: 16522
 -->
