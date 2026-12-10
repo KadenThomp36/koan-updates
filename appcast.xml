@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.34</title>
+            <pubDate>Wed, 09 Dec 2026 21:14:20 -0500</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.1.34</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.34</h2>
+<p>Agents that drive Koan are much faster and get stuck far less.</p>
+<ul>
+  <li><b>No more waiting for the last image.</b> An agent can read and use a page as soon as it’s there, instead of waiting for every image and tracker to finish: reading a page right after opening it went from 8 seconds to a few hundredths on slow sites.</li>
+  <li><b>Inside other sites’ frames.</b> Cookie banners, payment forms and embedded sign-ins in another site’s frame can now be clicked and filled; agents find them on their own.</li>
+  <li><b>Whole forms at once</b>, waiting for what happens instead of sleeping, real clicks four times faster, a fresh start in a fraction of a second instead of a relaunch, and smaller, quicker screenshots.</li>
+  <li><b>Kinder mistakes.</b> Misnamed options, stale tab ids and timeouts now say what went wrong and what to do, and the <code>koan</code> command uses the one inside a newer Koan by itself.</li>
+  <li><b>A calmer glow.</b> The light round a tab an agent is working in is one even band with long, low swells.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.34/Koan-0.1.34.zip" length="22301545" type="application/octet-stream" sparkle:edSignature="Ti6glO95YD1AsaizR42FJmljsUnTZG1Vnm5lbnrGL9IgB7ylJX8AIxMD5YGbbAYcJT0jBsZbwOSdMvvGMhyyBA=="/>
+        </item>
+        <item>
             <title>0.1.33</title>
             <pubDate>Wed, 09 Dec 2026 16:56:07 -0500</pubDate>
             <sparkle:version>36</sparkle:version>
@@ -148,27 +166,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.24/Koan-0.1.24.zip" length="21420437" type="application/octet-stream" sparkle:edSignature="6cWcVy97zegY7z5HjftHWs076FruYq9DQox0IrUNCS5zFjx7t/agmvWg1TNwFUhfdZROJhGVKpMkXJeoKlP0BA=="/>
         </item>
-        <item>
-            <title>0.1.23</title>
-            <pubDate>Mon, 07 Dec 2026 16:13:27 -0500</pubDate>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.23</h2>
-<p>Koan steps out of the sandbox, the agent’s light takes its own colour, and AutoFill knows when to get out of the way.</p>
-<ul>
-  <li><b>No more sandbox.</b> Koan now runs the way Chrome and Firefox do, so it can open any file on your Mac you can, a typed path included. Your tabs, history, settings and site data come along on the first launch: Koan copies them across and leaves the old copy where it was. Like Chrome’s, Koan’s files can now be read by other apps you run; your saved passwords and cards stay in the Keychain, behind Touch ID.</li>
-  <li><b>Each agent in its own colour.</b> The light round a tab an agent is working in is now one calm colour: Claude’s coral, Codex’s green, Cursor’s orange, Gemini’s blue, and so on. It breathes slowly, with a sheen running round the edge, and its pointer carries the agent’s name.</li>
-  <li><b>Round the page, not the window.</b> When you’re looking at the tab the agent is in, the light frames the page itself, on its rounded corners, and follows it as the sidebar moves.</li>
-  <li><b>Suggestions that leave.</b> The password and AutoFill suggestions close when you click elsewhere, switch tabs or apps, or submit, and no longer come straight back after filling. They follow their field as the page scrolls, and land under it even when the form sits in another site’s frame. “Save password?” closes when you click away.</li>
-  <li><b>No phone number in your birthday.</b> A date of birth or an ID number box is no longer mistaken for a phone field.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.23/Koan-0.1.23.zip" length="21095886" type="application/octet-stream" sparkle:edSignature="0xQjuTL/SC2HefJvGjfC9wQBBmA0utPht34ZypHiZAfe6cNUlUj4FHZ6yTGVGi1NT3z0XU50QhOyQLEtg3T6Cg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rdgma+PPx5h+kkn+7A6HczSbSTmD8AIdw38fqARC9Kqn8eE6eTQP6v03WdbP8j67xOYzaDUUVL7COkVPyM2bBw==
-length: 15940
+edSignature: YSvaUeuwzkViKORd8IkBjruHC0rLvniTBTBykuFpjYR+4IaZHcxR9oZfYobQZpEMfYjMsypl9Jt3WCoXYYFqBg==
+length: 15458
 -->
