@@ -6,6 +6,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.35</title>
+            <pubDate>Wed, 09 Dec 2026 22:30:43 -0500</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.1.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.35</h2>
+<p>Agents that drive Koan get quicker still, with nothing traded for it.</p>
+<ul>
+  <li><b>Twice as quick per step.</b> Each command an agent sends answers in about half the time, and through Koan’s agent connection in under a millisecond.</li>
+  <li><b>Several steps at once.</b> An agent can send a whole sequence (open a page, wait for it, read it) in one go instead of one at a time.</li>
+  <li><b>Faster looks and fresh starts.</b> Reading what’s on screen is several times faster the first time, and starting over takes a fraction of a second.</li>
+  <li><b>Nothing done twice.</b> If the connection to Koan drops in the middle of a change, it’s never quietly repeated.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.35/Koan-0.1.35.zip" length="22498440" type="application/octet-stream" sparkle:edSignature="zH6Uaez0HIxFZWASn/UvQzK6q6ypAwtKKqbzOhGGt5GDIIfshh7wy52pqHXRxIbuxgqo/9dchZ0pvBJikzlzCg=="/>
+        </item>
+        <item>
             <title>0.1.34</title>
             <pubDate>Wed, 09 Dec 2026 21:14:20 -0500</pubDate>
             <sparkle:version>37</sparkle:version>
@@ -147,28 +164,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.25/Koan-0.1.25.zip" length="21425387" type="application/octet-stream" sparkle:edSignature="dvfalWrLFTOs9bmN7NwGeVQTLmNYtTFP2hjdOLmT61IfD+hZsBKZnf5diqMeEhf3LdOJTOBEYBnQUbh06npIAQ=="/>
         </item>
-        <item>
-            <title>0.1.24</title>
-            <pubDate>Mon, 07 Dec 2026 17:47:16 -0500</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.24</h2>
-<p>A place to see all your spaces, a calmer way to make one, and an agent’s light that feels alive.</p>
-<ul>
-  <li><b>The overview.</b> ⇧⌘O, or the new grid button at the foot of the sidebar, lays out every space as a card in its own colours with its tabs, and every download as a card with a picture of the file. Click a space to go there; hover to edit or delete it.</li>
-  <li><b>New Space, set up first.</b> The + now opens a short wizard: a name and icon (or one of the suggestions), a look, and whether the space keeps its own cookies, with a live picture of its sidebar beside you. Nothing is made until you choose Create.</li>
-  <li><b>Delete asks first.</b> Deleting a space now asks, in a card that says plainly what goes with it.</li>
-  <li><b>Centred spaces.</b> The space icons sit centred at the foot of the sidebar, and the stray dot that sometimes appeared by the + is gone.</li>
-  <li><b>An agent’s light, reimagined.</b> While an agent works, soft swells of its colour rise off the edge of the page here and there, drifting and fading, never in the same place twice.</li>
-  <li><b>Show All downloads.</b> The downloads popover has a Show All button that opens them in the overview.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.24/Koan-0.1.24.zip" length="21420437" type="application/octet-stream" sparkle:edSignature="6cWcVy97zegY7z5HjftHWs076FruYq9DQox0IrUNCS5zFjx7t/agmvWg1TNwFUhfdZROJhGVKpMkXJeoKlP0BA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: YSvaUeuwzkViKORd8IkBjruHC0rLvniTBTBykuFpjYR+4IaZHcxR9oZfYobQZpEMfYjMsypl9Jt3WCoXYYFqBg==
-length: 15458
+edSignature: c20auRSjk3nswTrSS58cZ3e42U3uXeLwgTffgKgGz27KgoR7aEupFg5hC2DFpo+K+Hr16twH+X/E4kskrMeyAg==
+length: 14932
 -->
