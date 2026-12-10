@@ -6,6 +6,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.37</title>
+            <pubDate>Thu, 10 Dec 2026 12:01:17 -0500</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>0.1.37</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.37</h2>
+<p>Agents can tell what their clicks did, so they don’t guess, wait in vain or press Submit twice.</p>
+<ul>
+  <li><b>Every action says what happened.</b> After a click or a form submit, an agent hears where the page was, where it ended up, and what changed on it, even when a site saves first and moves on a few seconds later.</li>
+  <li><b>Sign-ins followed to the end.</b> When a work site bounces through its single sign-on, agents wait for the page you’d actually land on instead of stopping at the sign-in step.</li>
+  <li><b>One wait that fits.</b> Agents have a single “wait until the page has settled” that covers page changes, redirects and content still arriving.</li>
+  <li><b>Reading forms and pages.</b> Agents can read a form’s values back, and get a page’s headings, buttons and links to click exactly the right one.</li>
+  <li><b>Your view stays yours.</b> In your own Koan, an agent’s tabs open in the background, it says so if a click ever changes the tab you’re looking at, and it can close everything it opened when it’s done.</li>
+  <li><b>The pointer always says what it’s doing.</b> The label beside an agent’s pointer no longer goes blank while it works.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.37/Koan-0.1.37.zip" length="22914964" type="application/octet-stream" sparkle:edSignature="W16FP28CO2z48KK6CvkfXnUu1E/2MrFXAH2tHuPFFgfSZ69pl7tYZPqYmdYD3CACAMq7hN5uJhHO8TpjGvmaBw=="/>
+        </item>
+        <item>
             <title>0.1.36</title>
             <pubDate>Thu, 10 Dec 2026 10:53:15 -0500</pubDate>
             <sparkle:version>39</sparkle:version>
@@ -150,26 +169,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.28/Koan-0.1.28.zip" length="21660016" type="application/octet-stream" sparkle:edSignature="LM71VGGkNnYhMzJ4lwB6wpKAjO5lJN3Q93B0kV6nDmR3iGRNEz7L9ZHwFVBTghOPR8RAFbwOnnNC2RL3oswlDw=="/>
         </item>
-        <item>
-            <title>0.1.26</title>
-            <pubDate>Tue, 08 Dec 2026 08:48:16 -0500</pubDate>
-            <sparkle:version>29</sparkle:version>
-            <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.26</h2>
-<p>Know at a glance when you’re not on production.</p>
-<ul>
-  <li><b>Hazard tape for test sites.</b> Development, test and staging sites get yellow-and-black tape round the page and its tab in the sidebar. The page sits inside the tape, so nothing on it is covered, and each pane of a split gets its own.</li>
-  <li><b>Found from the address.</b> Koan recognises <code>localhost</code> and other addresses on your Mac, <code>.test</code> names, tunnels such as ngrok and Codespaces, preview deployments on Vercel, Netlify, Cloudflare Pages and Firebase, a development server on your local network, and words like staging, dev, qa, uat and pre-prod in the address. Real sites that only look like test sites, such as <code>dev.to</code>, are left alone.</li>
-  <li><b>Tools on the tape.</b> The label hanging from the top of the tape says what kind of site it is. Click it to hard reload, clear the site’s cookies and storage (that site only, never production’s), open the Web Inspector, or open the same page on production.</li>
-  <li><b>Your call, per site.</b> Remove the tape from a site Koan got wrong, or mark one it missed, from the label, the site menu by the address, or View ▸ Mark Site as Test Environment. Settings ▸ Pages ▸ Test Environments lists your choices, takes your own words, and turns it all off.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.26/Koan-0.1.26.zip" length="21644896" type="application/octet-stream" sparkle:edSignature="XjX4BIQMYq5kBCrKIEuDO2tGRhUz+EkU470rSVEmF+jahWJbX+PzumIB26X9wgap+/f/N9afx1bZv4AhCQyJCw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Ny9qP9f6Dx1CxxApu1ZUMUoG/G0bxQ56lLW2myNRppl1z3rcUEnifOa94G3aZU0Oxabmnv0NEyzONEJ4YyA9Dg==
-length: 15735
+edSignature: 0pCN+bAqOBzrAdqrGPE79rqegk+BgtaEemuKdEeWuV8DeFpSk7FqWu+I0nTcZmqafWSfMMKSr7ZNc7bwvsW0CQ==
+length: 15607
 -->
