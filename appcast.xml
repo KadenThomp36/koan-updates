@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.36</title>
+            <pubDate>Thu, 10 Dec 2026 10:53:15 -0500</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>0.1.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.36</h2>
+<p>Agents get through real sites without getting stuck, and without seeing what they shouldn’t.</p>
+<ul>
+  <li><b>Agents can fill your passwords, once you say so.</b> The first time an agent asks, Koan asks you in the browser window; allow it with Touch ID and agents fill saved logins from then on, including sign-in forms embedded from another site. They still never see a password. Turn it off in Settings ▸ Agent Control.</li>
+  <li><b>No more stuck sign-in sheets.</b> Pages an agent drives get a site’s own sign-in form instead of the Mac’s Apple Account sheet, and when a sheet does cover a page, agents see it and can close it.</li>
+  <li><b>Waiting that keeps up.</b> Agents follow single-page apps as they change pages, and can wait for a chat’s reply or streamed output and read just the new part, without polling.</li>
+  <li><b>Card numbers stay out of sight.</b> Card numbers, security codes and similar fields are never echoed back to an agent, and agents can type a value straight from a file.</li>
+  <li><b>Fewer surprises.</b> Agents hear when a tab opens in a work container, when a click matches more than one thing, and when Back didn’t go anywhere; and the <code>koan</code> command installs onto your PATH in one step.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.36/Koan-0.1.36.zip" length="22738252" type="application/octet-stream" sparkle:edSignature="MHE72aJ1V1NL7vHItyVtaaCPkMkmZgLFEmYLIm0aj5IwcKAmANLELlQWt1LpZ+AWKnQYoDNP3XzkD9xgdSX9Aw=="/>
+        </item>
+        <item>
             <title>0.1.35</title>
             <pubDate>Wed, 09 Dec 2026 22:30:43 -0500</pubDate>
             <sparkle:version>38</sparkle:version>
@@ -149,24 +167,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.26/Koan-0.1.26.zip" length="21644896" type="application/octet-stream" sparkle:edSignature="XjX4BIQMYq5kBCrKIEuDO2tGRhUz+EkU470rSVEmF+jahWJbX+PzumIB26X9wgap+/f/N9afx1bZv4AhCQyJCw=="/>
         </item>
-        <item>
-            <title>0.1.25</title>
-            <pubDate>Mon, 07 Dec 2026 22:02:01 -0500</pubDate>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.25</h2>
-<p>An agent’s light, smoother and easier to see.</p>
-<ul>
-  <li><b>Smooth round the corners.</b> The swells of light round the page and round a tab’s row now bend round corners as smoothly as they run along the sides, with no more odd shapes swinging across the edge.</li>
-  <li><b>Easier to see.</b> The light is deeper in colour and reaches further in from the page’s edge, and a tab an agent is working in glows more clearly in the sidebar.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.25/Koan-0.1.25.zip" length="21425387" type="application/octet-stream" sparkle:edSignature="dvfalWrLFTOs9bmN7NwGeVQTLmNYtTFP2hjdOLmT61IfD+hZsBKZnf5diqMeEhf3LdOJTOBEYBnQUbh06npIAQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: c20auRSjk3nswTrSS58cZ3e42U3uXeLwgTffgKgGz27KgoR7aEupFg5hC2DFpo+K+Hr16twH+X/E4kskrMeyAg==
-length: 14932
+edSignature: Ny9qP9f6Dx1CxxApu1ZUMUoG/G0bxQ56lLW2myNRppl1z3rcUEnifOa94G3aZU0Oxabmnv0NEyzONEJ4YyA9Dg==
+length: 15735
 -->
