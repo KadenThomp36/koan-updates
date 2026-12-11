@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.39</title>
+            <pubDate>Fri, 11 Dec 2026 12:08:16 -0500</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.39</h2>
+<p>Two fixes for agents at work.</p>
+<ul>
+  <li><b>Sign-ins with masked fields work again.</b> Some banks’ sign-in fields hide what you type and rebuild it one keystroke at a time. Text an agent typed or filled, and passwords Koan filled, could come out as a single letter there, and the form would untick Remember me. Koan now enters text the way a keystroke does, so the whole username goes in. When an agent fills a password, it’s also told whether the page kept what went in.</li>
+  <li><b>Nothing drawn over a full-screen Koan.</b> While an agent worked in the background, the hidden window it uses to keep pages rendering could appear over a full-screen Koan. That window now stays off screen and invisible.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.39/Koan-0.1.39.zip" length="24092902" type="application/octet-stream" sparkle:edSignature="P0kQY5LUZ3pk8v2aZXlKa4vH72y+TYyLAPgbOzQVOECqqZZVipJjKLkv+H67ZtlexirK4eqYrLrOcnxrdAgEBQ=="/>
+        </item>
+        <item>
             <title>0.1.38</title>
             <pubDate>Thu, 10 Dec 2026 23:26:44 -0500</pubDate>
             <sparkle:version>41</sparkle:version>
@@ -158,25 +173,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.30/Koan-0.1.30.zip" length="21860426" type="application/octet-stream" sparkle:edSignature="BMhFGLOPlpiGwKwoDj3/SoRgol+4Tz2iDVRUFkDb3VgUkDFvGBI467YszuWsPbYJemd509FdZe+NEUDr9As0Dw=="/>
         </item>
-        <item>
-            <title>0.1.29</title>
-            <pubDate>Tue, 08 Dec 2026 11:36:25 -0500</pubDate>
-            <sparkle:version>32</sparkle:version>
-            <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.29</h2>
-<p>Quieter tape, and a developer’s tools in the corner.</p>
-<ul>
-  <li><b>Calmer tape.</b> The tape round test environments is a muted ochre and charcoal now: still unmistakable, no longer shouting over the page.</li>
-  <li><b>Tools in the corner.</b> The label sits in the page’s top-right corner, with a toggle that opens a card of tools: open the same page on production or in another browser, hard reload, take a screenshot of the page or the whole of it, the Web Inspector, the page’s source, reload without content blockers, switch the site between light and dark, and see how much the site stores with a button to clear it.</li>
-  <li><b>Your card, your way.</b> Right-click the card to choose what it shows, or do it in Settings ▸ Pages ▸ Test Environments. Esc or a click anywhere else closes it.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.29/Koan-0.1.29.zip" length="21817095" type="application/octet-stream" sparkle:edSignature="DA/mddpkIItOC8odF7kopbuTfHB62V5hBKnZWo5XDE7INi9546EOvTjMwAdeORYp+83C4Q1OHTbNuxTlDDwuDA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: pS65QA4QJZ+8HjnIpH4uVnna1vmPxYThenMF6Q7Go1jnClj2gTK9V3tXOvc4rXW15HgLZolf/+FRgH3+i7bGDg==
-length: 16770
+edSignature: 9/VXXP+JeDZ9IPAnV2qDL7MX2vWZk81JTIlbMOJeEDu/myfIr0gNwCxCySF0TybBVqgFM+UzfLLr598wCBviDw==
+length: 16672
 -->
