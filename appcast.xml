@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.40</title>
+            <pubDate>Fri, 11 Dec 2026 16:53:20 -0500</pubDate>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>0.1.40</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.40</h2>
+<p>Bangs, and no more cookie banners.</p>
+<ul>
+  <li><b>Bangs.</b> Type <code>!w koan</code> or <code>koan !gh</code> in the command bar to search a site directly: over 13,000 bangs from Kagi’s list are built in, and the bar lists matching ones as you type <code>!</code>. They’re handled on your Mac, so the search goes straight to the site and never through your search engine. Add your own in Settings ▸ Search ▸ Bangs; <code>@w</code> still works.</li>
+  <li><b>Cookie banners blocked.</b> Koan now blocks cookie-consent banners with the EasyList Cookie List, on by default, and lets pages that froze scrolling behind one scroll again. Turn it off in Settings ▸ Privacy & Security, or turn blocking off for a site that needs an answer.</li>
+  <li><b>More ads blocked.</b> Koan’s blocking lists were dropping a few kinds of rules; about 250 EasyList rules that had been missing now apply.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.40/Koan-0.1.40.zip" length="24892625" type="application/octet-stream" sparkle:edSignature="4PgA5SoVhq///yv/+qMYyoyyS1nmQQZhlTsJ5nEpOudnxRStUeAqEoeckSABP0F06FzmOLfYE/o4rEvKE5cMBw=="/>
+        </item>
+        <item>
             <title>0.1.39</title>
             <pubDate>Fri, 11 Dec 2026 12:08:16 -0500</pubDate>
             <sparkle:version>42</sparkle:version>
@@ -156,26 +172,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.31/Koan-0.1.31.zip" length="21868027" type="application/octet-stream" sparkle:edSignature="OJbnXDtAsWk3hJxfMKg0cQ1FMrgHo+WDANk0Yy85OOm2QDTU5Ft/UVZ9iu4f1OsoDFUb0eWw6NoH/DHmAabgDg=="/>
         </item>
-        <item>
-            <title>0.1.30</title>
-            <pubDate>Tue, 08 Dec 2026 12:35:09 -0500</pubDate>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>0.1.30</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.30</h2>
-<p>A faster, steadier Find in Page that reaches everywhere on the page.</p>
-<ul>
-  <li><b>Nested content.</b> ⌘F now searches open shadow roots and slots, steps across iframes, opens closed <code>&lt;details&gt;</code> and hidden-until-found sections when you step to them, and scrolls inner scrolling boxes to the match.</li>
-  <li><b>No more stuck highlights.</b> Highlights are updated in place so cleared matches don’t linger after typing, backspacing, or pressing Esc, and leaving a page clears them before it enters the back-forward cache.</li>
-  <li><b>Faster on long pages.</b> The page’s text is read once and reused as you type, cutting per-keystroke search time on very large pages by 4–5×, and opening ⌘F starts preparing the page while you begin typing.</li>
-  <li><b>Split view, PDFs, and live counts.</b> The find bar now appears in split panes and over PDFs, counts update automatically when the page changes underneath, accents and curly quotes match naturally, and a new search starts from the current selection.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.30/Koan-0.1.30.zip" length="21860426" type="application/octet-stream" sparkle:edSignature="BMhFGLOPlpiGwKwoDj3/SoRgol+4Tz2iDVRUFkDb3VgUkDFvGBI467YszuWsPbYJemd509FdZe+NEUDr9As0Dw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 9/VXXP+JeDZ9IPAnV2qDL7MX2vWZk81JTIlbMOJeEDu/myfIr0gNwCxCySF0TybBVqgFM+UzfLLr598wCBviDw==
-length: 16672
+edSignature: I4cCaaybHpNdFjvMOxLfgtu9UZqnycBoQr/ardBPjSvruJ2vSWRIN6c2iSzEfrjcNyB4koAiaHGCy3zgGImXDw==
+length: 16534
 -->
