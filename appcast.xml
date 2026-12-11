@@ -6,6 +6,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.38</title>
+            <pubDate>Thu, 10 Dec 2026 23:26:44 -0500</pubDate>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.38</h2>
+<p>Agents get through far more of the web on the first try, and cost a lot less to hand Koan to.</p>
+<ul>
+  <li><b>SoundCloud works again.</b> One of Koan’s privacy rules was stopping SoundCloud’s own requests, not just its trackers. It now blocks only the beacons it’s meant to, and the bundled block lists are fresh.</li>
+  <li><b>Editors agents can write in.</b> Code editors (CodeMirror, Monaco), rich-text editors with their line breaks, and math fields like Desmos’s now take what an agent types, and it’s told if the editor changed it.</li>
+  <li><b>Pages that keep loading after they load.</b> Agents wait for the results a page fetches after it appears (search results, prices behind a spinner) and no longer sit on spinners that are only decoration.</li>
+  <li><b>Walls said by name.</b> An “allow ads” wall, a site that’s down or rate-limiting, or a human check is named outright. When an agent asks you to pass a check, it can tell whether anyone saw the request.</li>
+  <li><b>Lighter for AI apps.</b> Koan’s MCP server lists 31 everyday tools instead of 288, about a sixth of the room in an AI app’s context, with the rest one search away.</li>
+  <li><b>Shortcuts reach the page first.</b> When an agent presses a shortcut over a page, the page gets it before Koan’s menus, as it does for you, so things like Excalidraw’s export work.</li>
+  <li><b>Clearer answers.</b> PDFs read page by page, CSV files download, page alerts no longer stall an agent, and what a click opened, logged or changed comes back in plain words.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.38/Koan-0.1.38.zip" length="24088341" type="application/octet-stream" sparkle:edSignature="/yrosXmjlaoHovF8O/h1zGLg7+9kj4swLft6KyKTrxyK0Bqtr2LF5K3pd04Ly4I+xgbNb9tLl7I5BENFsey5DA=="/>
+        </item>
+        <item>
             <title>0.1.37</title>
             <pubDate>Thu, 10 Dec 2026 12:01:17 -0500</pubDate>
             <sparkle:version>40</sparkle:version>
@@ -154,24 +174,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.29/Koan-0.1.29.zip" length="21817095" type="application/octet-stream" sparkle:edSignature="DA/mddpkIItOC8odF7kopbuTfHB62V5hBKnZWo5XDE7INi9546EOvTjMwAdeORYp+83C4Q1OHTbNuxTlDDwuDA=="/>
         </item>
-        <item>
-            <title>0.1.28</title>
-            <pubDate>Tue, 08 Dec 2026 10:47:29 -0500</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>0.1.28</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.28</h2>
-<p>An agent’s light, softer and wider.</p>
-<ul>
-  <li><b>Softer, wider swells.</b> The light round the page rises out of the edge and settles back into it, with long, gradual falloffs and no visible rim, and each swell spreads wider along the edge.</li>
-  <li><b>Inside the tab.</b> A tab an agent is working in now glows from inside its row, behind its title, with only a faint glow around it.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.28/Koan-0.1.28.zip" length="21660016" type="application/octet-stream" sparkle:edSignature="LM71VGGkNnYhMzJ4lwB6wpKAjO5lJN3Q93B0kV6nDmR3iGRNEz7L9ZHwFVBTghOPR8RAFbwOnnNC2RL3oswlDw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0pCN+bAqOBzrAdqrGPE79rqegk+BgtaEemuKdEeWuV8DeFpSk7FqWu+I0nTcZmqafWSfMMKSr7ZNc7bwvsW0CQ==
-length: 15607
+edSignature: pS65QA4QJZ+8HjnIpH4uVnna1vmPxYThenMF6Q7Go1jnClj2gTK9V3tXOvc4rXW15HgLZolf/+FRgH3+i7bGDg==
+length: 16770
 -->
