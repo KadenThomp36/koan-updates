@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.41</title>
+            <pubDate>Sun, 13 Dec 2026 00:09:57 -0500</pubDate>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.41</h2>
+<ul>
+  <li><b>Chat replies reach agents sooner.</b> When an agent asked Koan to wait more than eight seconds for a reply to stop changing, it could wait until the timeout even with the full message on screen. Koan now keeps track of how long the reply has stayed the same. Updates elsewhere on the page no longer restart that timer.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.41/Koan-0.1.41.zip" length="24894358" type="application/octet-stream" sparkle:edSignature="o8DLlIJveRWp2+1YSfdeemAJzB3HHILDKyojc2b4ofie5BwQGEdMryCYdje7NfqY28SYuc7ue1h9gpBAckfyAQ=="/>
+        </item>
+        <item>
             <title>0.1.40</title>
             <pubDate>Fri, 11 Dec 2026 16:53:20 -0500</pubDate>
             <sparkle:version>43</sparkle:version>
@@ -158,23 +171,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.32/Koan-0.1.32.zip" length="21909659" type="application/octet-stream" sparkle:edSignature="+ox/XGW0IF2nxk9rWh1GCIfBBEiHHgJ6QnssFj9Xx8II2Fir+M5kDZxGTxJQ1hEWHVylBk73eSdnCWbr3YeTBQ=="/>
         </item>
-        <item>
-            <title>0.1.31</title>
-            <pubDate>Tue, 08 Dec 2026 12:55:44 -0500</pubDate>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.31</h2>
-<p>⌘F now searches inside text fields and text areas.</p>
-<ul>
-  <li><b>Text inputs and text areas.</b> Find in Page now matches and highlights values inside visible text <code>&lt;input&gt;</code> and <code>&lt;textarea&gt;</code> fields (while skipping password fields), scrolls inner scroll containers and wide inputs to the match, updates live as fields are edited, supports ⌘E from input selections, and selects the matched text inside the field when you press Esc.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.31/Koan-0.1.31.zip" length="21868027" type="application/octet-stream" sparkle:edSignature="OJbnXDtAsWk3hJxfMKg0cQ1FMrgHo+WDANk0Yy85OOm2QDTU5Ft/UVZ9iu4f1OsoDFUb0eWw6NoH/DHmAabgDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: I4cCaaybHpNdFjvMOxLfgtu9UZqnycBoQr/ardBPjSvruJ2vSWRIN6c2iSzEfrjcNyB4koAiaHGCy3zgGImXDw==
-length: 16534
+edSignature: OtevOEtRvdUsCnWZXNrIjAGNZCQ939avIaOCgMg57ANlK/9yKRobXMYySe/prcCAwPRCR9ZA/Grs4bW+3lY8Bw==
+length: 16392
 -->
