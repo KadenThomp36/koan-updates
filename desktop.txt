@@ -1,0 +1,40 @@
+koan-feed 1 da726b9a 3pRBzVzXsQOVycLDu8A5QHKmWddHt+mwSuddiwIzWa7zNhUJinRP9Zyq3XD7bOLZjWFlKDOMoloGbxtjOl4GBw==
+
+{
+ "issued": "2026-12-24T20:15:29Z",
+ "releases": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-24",
+   "title": "The first Koan for Linux and Windows",
+   "notes": "<h2>Koan 0.1.0</h2>\n<p>The Mac’s sidebar and its calm, on Linux and Windows: Chromium’s engine, without Google’s services.</p>\n<ul>\n  <li><b>A sidebar that is the browser.</b> Workspaces with their own colours, essentials, pinned tabs, nested folders and live folders that follow a feed or a GitHub repository. Collapse it to icons, put it on either side, or hide it in compact mode.</li>\n  <li><b>More than one page at a time.</b> Split view with up to four panes, and Glance for a quick look at a link without leaving the page.</li>\n  <li><b>Private by default.</b> Ads, trackers and cookie banners are blocked, private windows leave nothing behind, and a Koan that’s left alone asks nobody for anything.</li>\n  <li><b>Your extensions.</b> Those for Chrome work here, and each sees only the sites you let it see.</li>\n  <li><b>Passwords, cards and addresses.</b> Kept encrypted on this computer and filled in when you say so. Koan brings them along from your other browser, with your bookmarks and history.</li>\n  <li><b>The same on all your computers.</b> Koan Sync keeps tabs, workspaces and bookmarks alike, encrypted so that nobody else can read them, through a server of your own. One of your computers will do.</li>\n  <li><b>Kept apart.</b> Profiles are whole Koans side by side, one for work and one for home. Containers give a workspace its own sign-ins, and routes send a site to the workspace it belongs in.</li>\n  <li><b>For reading.</b> A reader for long pages, translation that happens on this computer, and a card for whatever is playing.</li>\n  <li><b>Web apps.</b> Any site can open in a window of its own, with its own icon among your apps.</li>\n  <li><b>Built for agents, when you want them.</b> <code>koan</code>, a command-line tool and MCP server, comes with it and stays off until you turn it on in Settings.</li>\n</ul>\n",
+   "important": false,
+   "files": {
+    "appimage-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.0/Koan-0.1.0-x86_64.AppImage",
+     "size": 189266424,
+     "sha256": "624564dde2546798aee39d0f10f2345df4949eb588ef72a597d1a824f931fb9c",
+     "needs": "2.35"
+    },
+    "tar-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.0/koan-0.1.0-linux-x86_64.tar.zst",
+     "size": 160884434,
+     "sha256": "ae595a34494faa68a31f3019f10d9c664782ea1c7674e58b922fa9e29d0651cc",
+     "needs": "2.35"
+    },
+    "windows-setup-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.0/Koan-0.1.0-setup.exe",
+     "size": 148630254,
+     "sha256": "b43ebc8d8c4b0eb9a9e23c09ea5ae3fc99d6817fbc65c298a61bdf1d09e35a96",
+     "needs": "10.0.17763"
+    },
+    "windows-zip-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.0/Koan-0.1.0-windows-x64.zip",
+     "size": 210078782,
+     "sha256": "5aa05bed6c504fd3d93e1703e7ab736adc2592bb443a822cbc3fda6d41eb7e60",
+     "needs": "10.0.17763"
+    }
+   }
+  }
+ ]
+}
