@@ -115,7 +115,7 @@ footer span { margin-left: auto; }
   <section id="windows">
     <h2>Windows<small>10 and 11, 64-bit</small></h2>
     <div>
-      <p><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-setup.exe">Download the installer</a> (149 MB) and open it. It asks nothing, needs no administrator, and opens Koan when it’s done.</p>
+      <p><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-setup.exe">Download the installer</a> (149 MB) and open it. It asks nothing, needs no administrator, and opens Koan when it’s done.</p>
       <p>Windows doesn’t know Koan yet and says so: choose <b>More info</b>, then <b>Run anyway</b>. This line in PowerShell does the same without the question:</p>
       <div class="line"><code>irm https://kadenthomp36.github.io/koan-updates/install.ps1 | iex</code><button type="button">Copy</button></div>
       <p>Koan asks on its second start whether it may look for new versions, and installs them itself. To remove it, go to Apps in Windows’ settings.</p>
@@ -130,10 +130,10 @@ footer span { margin-left: auto; }
       <p>New versions then come with the system’s other updates. To be rid of Koan, end the same line with <code>sh -s -- --remove</code>.</p>
       <p>Or take the file for your system and open it:</p>
       <ul class="files">
-        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/koan-browser_0.1.1_amd64.deb">Debian, Ubuntu, Mint</a><span>.deb, 154 MB</span></li>
-        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/koan-browser-0.1.1-1.x86_64.rpm">Fedora</a><span>.rpm, 164 MB</span></li>
-        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/koan-browser-bin-0.1.1-1-x86_64.pkg.tar.zst">Arch, Omarchy</a><span>.pkg.tar.zst, 160 MB</span></li>
-        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-x86_64.AppImage">Any other: one file that updates itself</a><span>.AppImage, 189 MB</span></li>
+        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/koan-browser_0.1.2_amd64.deb">Debian, Ubuntu, Mint</a><span>.deb, 154 MB</span></li>
+        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/koan-browser-0.1.2-1.x86_64.rpm">Fedora</a><span>.rpm, 164 MB</span></li>
+        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/koan-browser-bin-0.1.2-1-x86_64.pkg.tar.zst">Arch, Omarchy</a><span>.pkg.tar.zst, 160 MB</span></li>
+        <li><a href="https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-x86_64.AppImage">Any other: one file that updates itself</a><span>.AppImage, 189 MB</span></li>
       </ul>
       <p>On Ubuntu take the .deb: the system doesn’t let the .AppImage protect you from the pages you open.</p>
     </div>
@@ -165,8 +165,8 @@ footer span { margin-left: auto; }
 
   const show = () => {
     if (system === "windows") get.replaceChildren(
-      made("a", { className: "button", href: "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-setup.exe" }, "Download for Windows"),
-      made("p", { className: "fine" }, "Windows 10 and 11 · Koan 0.1.1 · 149 MB"),
+      made("a", { className: "button", href: "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-setup.exe" }, "Download for Windows"),
+      made("p", { className: "fine" }, "Windows 10 and 11 · Koan 0.1.2 · 149 MB"),
       made("p", { className: "fine" }, "Windows asks first: ", link("windows", "what to choose"), ". Also for ", link("mac", "Mac"), " and ", link("linux", "Linux"), "."));
     if (system === "mac") get.replaceChildren(
       made("a", { className: "button", href: mac.href }, "Download for Mac"),
@@ -175,7 +175,7 @@ footer span { margin-left: auto; }
     if (system === "linux") {
       const line = document.querySelector("#linux .line").cloneNode(true);
       line.style.cssText = "margin:0;max-width:100%;text-align:left";
-      get.replaceChildren(line, made("p", { className: "fine" }, "In a terminal, on any Linux · Koan 0.1.1"),
+      get.replaceChildren(line, made("p", { className: "fine" }, "In a terminal, on any Linux · Koan 0.1.2"),
         made("p", { className: "fine" }, "Or ", link("linux", "the file for your system"), ". Also for ", link("mac", "Mac"), " and ", link("windows", "Windows"), "."));
       copies(line);
     }

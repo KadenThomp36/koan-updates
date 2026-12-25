@@ -4,11 +4,11 @@
 # (Made by KoanDesktop/packaging/release/website.py. Plain letters only: Windows PowerShell reads it as Latin-1.)
 & {
     $ErrorActionPreference = 'Stop'
-    $version = '0.1.1'; $address = 'https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-setup.exe'; $sum = '70c54e0dba41e66c5fdec1c81481050cc73215eab714f024512326c2b4b0c1b8'
+    $version = '0.1.2'; $address = 'https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-setup.exe'; $sum = 'd89261aa014f122aef59b9e079f9f046456fcdc572ba11e3c732cbe1de078f32'
     if (-not [Environment]::Is64BitOperatingSystem -or [Environment]::OSVersion.Version.Build -lt 17763) {
         Write-Host 'Koan needs Windows 10 (version 1809) or newer, 64-bit.'; return
     }
-    $file = Join-Path ([IO.Path]::GetTempPath()) 'Koan-0.1.1-setup.exe'
+    $file = Join-Path ([IO.Path]::GetTempPath()) 'Koan-0.1.2-setup.exe'
     Write-Host "Fetching Koan $version (149 MB)..."
     # Windows has had curl since that version. Its own way to fetch a file is many times slower, or asks for TLS that's too old.
     & "$env:SystemRoot\System32\curl.exe" -fL --proto-redir '=https' --retry 3 --progress-bar -o $file $address

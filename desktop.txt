@@ -1,8 +1,41 @@
-koan-feed 1 da726b9a guHgx5/CM43hY3hva6nn0lAeDN4ofHted/UI1i9tq/1pW+MmNHT2bDqcazOlyO/Au3KqFtlfhSdNVfGS1I6VCw==
+koan-feed 1 da726b9a 5xuRCI2BvKwYtE703Nex8s+pqshWxrFyPEiJxMVr+WDyR4YvlatbSyMytl++ULFOjCLVrTg8iMXwZnWX2PzPCQ==
 
 {
- "issued": "2026-12-25T20:11:04Z",
+ "issued": "2026-12-25T23:27:26Z",
  "releases": [
+  {
+   "version": "0.1.2",
+   "date": "2026-12-25",
+   "title": "Agents misread pages less, and a fix for Koan Sync",
+   "notes": "<h2>Koan 0.1.2</h2>\n<p>Agents misread pages less and wait for the right thing, and Koan Sync keeps your bookmark folders as you made them.</p>\n<ul>\n  <li><b>Dialogs first.</b> With a dialog open, text goes into the dialog’s field, not into one of the same name behind it.</li>\n  <li><b>Fields you can’t see.</b> A page that only listens to the keyboard gets the keys an agent types.</li>\n  <li><b>Slow answers.</b> Koan waits up to 20 seconds for a page that is still waiting for its server, and says when the answer hasn’t come.</li>\n  <li><b>Pages within pages.</b> Waiting for words finds them in an embedded page too, and says which one has them.</li>\n  <li><b>Fewer wrong guesses.</b> Agents are told when a list was sorted anew, and when a field has run their lines together.</li>\n  <li><b>Bookmark folders stay apart.</b> Two folders with the same name in different places could become one when a lot of changes arrived through Koan Sync at once. They don’t any more.</li>\n</ul>\n",
+   "important": false,
+   "files": {
+    "appimage-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-x86_64.AppImage",
+     "size": 189331960,
+     "sha256": "66029a5349c908728d17aca82c15a848dfcc5e0603939a6e1b141be2ee19d72e",
+     "needs": "2.35"
+    },
+    "tar-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/koan-0.1.2-linux-x86_64.tar.zst",
+     "size": 160943191,
+     "sha256": "f847f59d45809ecb986ea52182fc2cc4f982a988f488f0beeacce8bcd1a91977",
+     "needs": "2.35"
+    },
+    "windows-setup-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-setup.exe",
+     "size": 148701459,
+     "sha256": "d89261aa014f122aef59b9e079f9f046456fcdc572ba11e3c732cbe1de078f32",
+     "needs": "10.0.17763"
+    },
+    "windows-zip-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.2/Koan-0.1.2-windows-x64.zip",
+     "size": 210175683,
+     "sha256": "f3c4871653fb58ddfe5448d11cc04686aec3552d9a62774fb90989bad3be76db",
+     "needs": "10.0.17763"
+    }
+   }
+  },
   {
    "version": "0.1.1",
    "date": "2026-12-25",
