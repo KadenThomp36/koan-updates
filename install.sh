@@ -8,13 +8,13 @@
 # the checksums below before anything is done with it. (Made by KoanDesktop/packaging/release/website.py.)
 set -eu
 
-version=0.1.0
+version=0.1.1
 site=https://kadenthomp36.github.io/koan-updates
-files=https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.0
+files=https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1
 repository=https://github.com/KadenThomp36/koan-updates/releases/download/linux
-deb=koan-browser_0.1.0_amd64.deb deb_sum=ffc6c5d9d4fc12ff9209a72cf21bd2c6f45758af5e803c9faa27ca7f894d3e47
-rpm=koan-browser-0.1.0-1.x86_64.rpm rpm_sum=08a3fd672045d3846a63afc42dd5dbf44787b6f373b3222fef666306438f27f7
-appimage=Koan-0.1.0-x86_64.AppImage appimage_sum=624564dde2546798aee39d0f10f2345df4949eb588ef72a597d1a824f931fb9c
+deb=koan-browser_0.1.1_amd64.deb deb_sum=bcd96615ee55abfca040ec67bfbbba366a41444365a2a356b92f8e7fd58c0ffe
+rpm=koan-browser-0.1.1-1.x86_64.rpm rpm_sum=76fcfe854d6fefcdef2b8f606b0c17542341c5a8cd664e1bfc5f0514844c872e
+appimage=Koan-0.1.1-x86_64.AppImage appimage_sum=27f5dd46b367b90e5528fd5c5911b2af6437a8d36b026a350c67d4a1d49e0d8b
 key_sum=1dfe69c7bc0508fb2ba715823010485afffc2d18cc9bb7e5182778fd961d8b15
 fingerprint=7B600F9947728A2EA2973477AFBFB8A5D89F0310
 

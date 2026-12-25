@@ -1,8 +1,41 @@
-koan-feed 1 da726b9a 3pRBzVzXsQOVycLDu8A5QHKmWddHt+mwSuddiwIzWa7zNhUJinRP9Zyq3XD7bOLZjWFlKDOMoloGbxtjOl4GBw==
+koan-feed 1 da726b9a guHgx5/CM43hY3hva6nn0lAeDN4ofHted/UI1i9tq/1pW+MmNHT2bDqcazOlyO/Au3KqFtlfhSdNVfGS1I6VCw==
 
 {
- "issued": "2026-12-24T20:15:29Z",
+ "issued": "2026-12-25T20:11:04Z",
  "releases": [
+  {
+   "version": "0.1.1",
+   "date": "2026-12-25",
+   "title": "A security fix, and less waiting with many tabs",
+   "notes": "<h2>Koan 0.1.1</h2>\n<p>A security fix for a Koan that agents on other computers use, and much less waiting when you have many tabs.</p>\n<ul>\n  <li><b>Files stay where they are.</b> An agent connected from another computer could read files on the computer Koan runs on. It can’t any more. If you share a Koan with agents this way, update it soon.</li>\n  <li><b>Moving many tabs.</b> Moving a selection to another workspace loads one page instead of all of them, and no longer crashes with a thousand tabs or more.</li>\n  <li><b>Many tabs with extensions.</b> Closing, reopening or moving hundreds of tabs no longer freezes the window while an extension is running.</li>\n  <li><b>Clearing history.</b> Deleting many pages at once is many times faster.</li>\n  <li><b>Quieter on your disk.</b> A page whose title keeps changing is saved now and then, not every second.</li>\n  <li><b>Koan Sync.</b> Starting over with a new code asks before anything is deleted, and your own server is found by its name alone.</li>\n  <li><b>Agents get stuck less.</b> They see chats and dialogs they used to miss, hear when a page fills in late, and no longer end up in each other’s tabs.</li>\n</ul>\n",
+   "important": false,
+   "files": {
+    "appimage-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-x86_64.AppImage",
+     "size": 189323768,
+     "sha256": "27f5dd46b367b90e5528fd5c5911b2af6437a8d36b026a350c67d4a1d49e0d8b",
+     "needs": "2.35"
+    },
+    "tar-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/koan-0.1.1-linux-x86_64.tar.zst",
+     "size": 160934844,
+     "sha256": "81b4cb0d788f6812bee70e120463cc1d906d6e45d9f66aabca9a60e2cdea7767",
+     "needs": "2.35"
+    },
+    "windows-setup-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-setup.exe",
+     "size": 148715659,
+     "sha256": "70c54e0dba41e66c5fdec1c81481050cc73215eab714f024512326c2b4b0c1b8",
+     "needs": "10.0.17763"
+    },
+    "windows-zip-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.1/Koan-0.1.1-windows-x64.zip",
+     "size": 210157499,
+     "sha256": "28be2f28a3ac3c623bb468adb546a29976a8d37e3677ffd34593500051d055ec",
+     "needs": "10.0.17763"
+    }
+   }
+  },
   {
    "version": "0.1.0",
    "date": "2026-12-24",
