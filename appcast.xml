@@ -6,6 +6,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Koan</title>
         <item>
+            <title>0.1.42</title>
+            <pubDate>Fri, 25 Dec 2026 16:17:35 -0500</pubDate>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Koan 0.1.42</h2>
+<p>Your Mac can now sync with Koan on Windows and Linux.</p>
+<ul>
+  <li><b>Sync through a server of your own.</b> Your workspaces, pinned tabs, essentials and bookmarks, and if you choose your open tabs and history, stay the same on your Mac and on Koan for Windows and Linux. Koan on one of those computers can host the server, or you run <code>koan sync serve</code> on a machine that’s always on. Set it up in Settings ▸ Sync ▸ Your Own Server, with a new account or with the sync code of a device that has one. Everything is encrypted on your Mac first, so the server can’t read it. It’s off until you set it up.</li>
+  <li><b>Beside iCloud, or without it.</b> iCloud sync stays as you have it. With both on, your Mac passes changes on between the two.</li>
+  <li><b>Steadier sync.</b> Bookmarks you imported on two Macs no longer leave hidden copies in iCloud that came back after you deleted one. Clearing history on one Mac no longer takes pages you visited later on another. Something you bring back right after deleting it now stays.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.42/Koan-0.1.42.zip" length="25188950" type="application/octet-stream" sparkle:edSignature="EqQikXVhPUOIYDnc70PQPHz7SAXBsCwKV+3eT647Gdk2lDvYCB8fQOEOyx9ZpuMJw3kT0gnMpf48QnkCyWNuDw=="/>
+        </item>
+        <item>
             <title>0.1.41</title>
             <pubDate>Sun, 13 Dec 2026 00:09:57 -0500</pubDate>
             <sparkle:version>44</sparkle:version>
@@ -155,25 +171,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.33/Koan-0.1.33.zip" length="21910575" type="application/octet-stream" sparkle:edSignature="qLM4wA+I5Ao/l0tbZAx1O6nulWQwtWDAhK/EwJjgx507HVQmYvtYYnbVDC6YUw1hwsv8nfR5XKxSu9RkQMJ3Cw=="/>
         </item>
-        <item>
-            <title>0.1.32</title>
-            <pubDate>Tue, 08 Dec 2026 13:24:43 -0500</pubDate>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>Koan 0.1.32</h2>
-<p>A Zen-style slide-over Library, and HTTPS sites that can talk to local servers with your say-so.</p>
-<ul>
-  <li><b>Slide-over Library.</b> Downloads, Spaces, History, Bookmarks, and Other Devices now live together in a full-height drawer that slides cleanly from the sidebar’s edge. ⇧⌘O reopens where you left off, and ⌥⌘L opens straight to Downloads.</li>
-  <li><b>One footer button.</b> The separate Downloads button and full-window Spaces overview are folded into the Library button in the sidebar footer, which still shows the progress ring and completion flourish while downloads run.</li>
-  <li><b>HTTPS to local servers.</b> Secure pages can now reach local servers on <code>localhost</code>, <code>*.localhost</code>, <code>127.0.0.1</code>, and <code>::1</code> over <code>fetch</code> and <code>XMLHttpRequest</code> once you grant the site’s “Apps on This Mac” permission (Ask by default, with real <code>Origin</code> headers and CORS preflight).</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/KadenThomp36/koan-updates/releases/download/v0.1.32/Koan-0.1.32.zip" length="21909659" type="application/octet-stream" sparkle:edSignature="+ox/XGW0IF2nxk9rWh1GCIfBBEiHHgJ6QnssFj9Xx8II2Fir+M5kDZxGTxJQ1hEWHVylBk73eSdnCWbr3YeTBQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: OtevOEtRvdUsCnWZXNrIjAGNZCQ939avIaOCgMg57ANlK/9yKRobXMYySe/prcCAwPRCR9ZA/Grs4bW+3lY8Bw==
-length: 16392
+edSignature: pyHCTz7piuIPv+Ymy5Mn78XSuO/31ZnJg/JzhJk9myEze5nw5ugS1+GQwjmAsW+UtAhfi4x+aXE6oulxkPVdBA==
+length: 16467
 -->
