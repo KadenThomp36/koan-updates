@@ -1,8 +1,41 @@
-koan-feed 1 da726b9a 5xuRCI2BvKwYtE703Nex8s+pqshWxrFyPEiJxMVr+WDyR4YvlatbSyMytl++ULFOjCLVrTg8iMXwZnWX2PzPCQ==
+koan-feed 1 da726b9a ARQstZrpEI3grOxfsWTmJu17jV5rXGsqbMor2C4/5KqGxbMxD9OqZFPbBL58HEHNZJ/e73pPeeNpeX4DdLBwCw==
 
 {
- "issued": "2026-12-25T23:27:26Z",
+ "issued": "2026-12-30T04:58:28Z",
  "releases": [
+  {
+   "version": "0.1.3",
+   "date": "2026-12-30",
+   "title": "Sync says what’s so, and downloads survive a restart",
+   "notes": "<h2>Koan 0.1.3</h2>\n<p>Koan Sync tells you when something isn’t right, and a download you paused is still there after a restart.</p>\n<ul>\n  <li><b>Setting up sync.</b> Koan asks first whether one of your devices syncs already, so you don’t end up with a second account that none of the others know.</li>\n  <li><b>No other device yet?</b> Sync says “No other device has joined” until one has, and tells you when nothing is chosen to sync. It used to say “Up to date”.</li>\n  <li><b>When the server is away.</b> Sync notices within seconds, even while nothing changes. Once the server is back, what waited goes up by itself.</li>\n  <li><b>Things a newer Koan made.</b> If something on your server can’t be read here, Settings ▸ Sync says so.</li>\n  <li><b>Downloads go on.</b> One that was paused or still coming when you quit can be resumed where it stopped, if its server allows that.</li>\n  <li><b>Signing in with Google.</b> Koan now says its own name on Google’s sign-in page. That may end the message that this browser may not be secure. It hasn’t been tried with a real account yet.</li>\n  <li><b>Tabs stay loaded on Windows.</b> Koan no longer puts half of them to sleep while the computer has plenty of memory.</li>\n  <li><b>The <code>koan</code> command.</b> On Windows its output ends when the command does. Starting Koan with it should also leave the keyboard where it was, which hasn’t been tried on a real PC yet. Waiting for a page that fails to load counts as a failure.</li>\n  <li><b>Agents stay in their folders.</b> A folder that was swapped for a link after an agent chose it could lead its files somewhere else. Nothing is saved through one any more.</li>\n  <li><b>Links are safe from clearing up.</b> When Koan deleted a folder of its own, it could also delete the files behind a link somebody had put there. It takes away only the link now.</li>\n</ul>\n<p>Still open: a window opened by another site is told for a moment that it has no size.</p>\n",
+   "important": false,
+   "files": {
+    "appimage-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.3/Koan-0.1.3-x86_64.AppImage",
+     "size": 189389304,
+     "sha256": "b1663af9c9a0b77f380275185d9bae5b55b5c90f9afebee3c82e38e4e0eeecfd",
+     "needs": "2.35"
+    },
+    "tar-x86_64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.3/koan-0.1.3-linux-x86_64.tar.zst",
+     "size": 160983903,
+     "sha256": "6b9bd326e035b9fc3fa3bd3a65559d61e73cfaccd613fe71ce75372d20917a27",
+     "needs": "2.35"
+    },
+    "windows-setup-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.3/Koan-0.1.3-setup.exe",
+     "size": 148755066,
+     "sha256": "ade50dca8cba7407ffd787a14ea965a4eb164f63d56207b6ad2ace8ae3c3ef43",
+     "needs": "10.0.17763"
+    },
+    "windows-zip-x64": {
+     "url": "https://github.com/KadenThomp36/koan-updates/releases/download/desktop-v0.1.3/Koan-0.1.3-windows-x64.zip",
+     "size": 210237739,
+     "sha256": "48416834d47e76de7528cae342fa92fe8c9128795578c7dc72480d1aff4976ce",
+     "needs": "10.0.17763"
+    }
+   }
+  },
   {
    "version": "0.1.2",
    "date": "2026-12-25",
